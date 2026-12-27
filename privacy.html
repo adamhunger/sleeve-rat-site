@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy policy · Sleeve Rat</title>
+<style>
+body{margin:auto;padding:5vw;max-width:740px;background:#fff4d9;color:#201923;font:18px/1.55 system-ui}
+nav,footer{display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;border-bottom:3px solid;padding:1rem 0;font-weight:750}
+a{color:#852a16;text-underline-offset:4px}
+h1{font:italic 900 clamp(3rem,10vw,6.8rem)/.95 Georgia;letter-spacing:-.055em;margin:.65em 0 .35em}
+h2{font-size:1.35rem;line-height:1.2;margin:1.6em 0 .3em}
+p{margin:.6em 0 1em}
+.lead{font:1.6rem/1.35 Georgia}
+footer{margin-top:3em;border-top:3px solid;border-bottom:0;font-size:.9rem}
+.disc{display:inline-block;width:1em;height:1em;background:radial-gradient(circle,#fff4d9 10%,#201923 11% 15%,#ff602d 16% 36%,#201923 37%);border-radius:50%;vertical-align:middle;margin-right:.45em}
+</style></head><body><nav><a href="./"><span class="disc"></span>Sleeve Rat</a><a href="privacy.html">Privacy policy</a></nav><main><h1>Privacy policy</h1>
+<p>This policy covers Sleeve Rat, a personal CD ripper for macOS developed by Adam Hunger.</p>
+<h2>Google Drive access</h2>
+<p>Sleeve Rat requests permission to see, edit, create and delete Google Drive files. This broad permission lets it work with albums you uploaded yourself. The ripper directs its library operations to the configured Music folder through rclone on your Mac.</p>
+<p>It reads folder and file names, sizes, checksums and rip reports to identify discs, number albums, detect duplicates and resume transfers. It creates or renames album folders and uploads or replaces MP3s, cover photos, track lists and reports. A requested re-rip can replace existing tracks.</p>
+<h2>Processing and sharing</h2>
+<p>Files travel between your Mac and Google Drive. The developer operates no server that collects your music or Google credentials. Sleeve Rat uses Google data only for your library operations. It does not sell Google data, use it for advertising or use it to train models.</p>
+<p>For online identification, Sleeve Rat sends disc or release identifiers to MusicBrainz and may send acoustic fingerprints and durations derived from local audio to AcoustID. You can disable identification with the offline option. Google Drive transfers still require a connection.</p>
+<h2>Storage and deletion</h2>
+<p>Rclone stores authorization tokens locally. Sleeve Rat uses temporary storage on your Mac and retains incomplete transfers for retry. Verified uploads stay in your Drive until you remove them. You can delete them in Drive and revoke access in <a href="https://myaccount.google.com/connections">Google Account connections</a>. Remove the local rclone configuration and pending cache to clear local credentials and queued files.</p>
+<p>Sleeve Rat’s use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Questions</h2><p>Contact Adam Hunger through the <a href="https://github.com/adamhunger/sleeve-rat-site/issues">site issue tracker</a>. Issues are public. Keep personal details and credentials private.</p></main><footer>Adam Hunger · Sleeve Rat<a href="https://github.com/adamhunger/sleeve-rat-site/issues">Contact the developer</a></footer></body></html>
