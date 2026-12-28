@@ -16,6 +16,9 @@
 <h2>Processing and sharing</h2>
 <p>Files travel between your Mac and Google Drive. The developer operates no server that collects your music or Google credentials. Sleeve Rat uses Google data only for your library operations. It does not sell Google data, use it for advertising or use it to train models.</p>
 <p>For online identification, Sleeve Rat sends disc or release identifiers to MusicBrainz and may send acoustic fingerprints and durations derived from local audio to AcoustID. You can disable identification with the offline option. Google Drive transfers still require a connection.</p>
+<h2>Live concerts and lyrics</h2>
+<p>When you enable live analysis, Whisper transcribes audio on your Mac. Sleeve Rat saves timestamped transcripts and title reviews in your Google Drive album folder. Your reference lyric files stay on your Mac. You can remove the transcripts and reviews from Drive along with the album or separately.</p>
+<p>Optional lookups send an artist name to Apple’s music catalog, request a year of Springsteen shows from Brucebase, or send artist, city and year to setlist.fm using your own API key. These services receive no audio, transcripts or lyric files from Sleeve Rat. The public website never asks for your key.</p>
 <h2>Storage and deletion</h2>
 <p>Rclone stores authorization tokens locally. Sleeve Rat uses temporary storage on your Mac and retains incomplete transfers for retry. Verified uploads stay in your Drive until you remove them. You can delete them in Drive and revoke access in <a href="https://myaccount.google.com/connections">Google Account connections</a>. Remove the local rclone configuration and pending cache to clear local credentials and queued files.</p>
 <p>Sleeve Rat’s use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>

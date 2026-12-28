@@ -37,3 +37,8 @@ p{margin:.6em 0}
 .brand img{width:36px}
 nav,.foot{font-size:.82rem}
 }
+.live{display:grid;grid-template-columns:1fr 2.1fr;gap:4%;border-top:5px solid;padding:40px 0}
+.live h2{font-size:clamp(2.6rem,5vw,4.5rem);color:var(--red);line-height:.96;margin:.3em 0}
+.live p:first-child{margin-top:0}
+.live a{font-weight:700}
+@media(max-width:760px){.live{grid-template-columns:1fr;gap:1em}}
