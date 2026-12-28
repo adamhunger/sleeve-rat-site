@@ -1,0 +1,39 @@
+:root{--paper:#fff0c9;--ink:#10100f;--red:#d8100a;--ice:#59eff6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.1rem/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.2em}
+a:hover{color:#ae1008}
+header,footer{background:var(--ink);color:var(--paper)}
+header a:hover,footer a:hover{color:var(--ice)}
+.wrap{width:min(90%,1150px);margin:auto}
+nav,.foot,.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav,.foot{padding:16px 0;font-weight:700;font-size:.92rem}
+.brand{font:italic 1000 1.4rem/1 Impact,'Arial Black',sans-serif;letter-spacing:-.055em;text-transform:uppercase;text-decoration:none}
+.brand img{width:46px}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4%;padding:clamp(36px,5vw,80px) 0}
+.label,.side{font:900 .88rem/1.3 'Courier New',monospace;letter-spacing:.08em;text-transform:uppercase}
+.label{display:inline-block;color:var(--ice);background:var(--ink);padding:.45em .8em}
+h1,h2{font-family:Impact,'Arial Black',system-ui,sans-serif;text-transform:uppercase;letter-spacing:-.04em;line-height:1;font-weight:1000}
+h1{font-size:clamp(3rem,7vw,6rem);margin:.28em 0}
+.hero h1{font-size:min(11vw,144px);line-height:.85;letter-spacing:-.065em;transform:skew(-9deg) rotate(-4deg);margin:.22em 0 .28em .04em;-webkit-text-stroke:.016em}
+.hero h1 span{color:var(--red)}
+.hero p{max-width:26em;font-weight:550;font-size:clamp(1.1rem,1.6vw,1.36rem);line-height:1.4;margin:0}
+.art{position:relative;transform:rotate(0);border-radius:50%;background:repeating-radial-gradient(circle,#111 0 5px,#393633 6px,#111 7px);padding:5%;box-shadow:6px 7px var(--red)}
+.art img{display:block;width:100%;height:auto}
+.art::after,.art::before{position:absolute;content:'✦';font-size:clamp(3rem,6vw,6rem);line-height:1;color:var(--red);top:2%;left:0}
+.art::after{top:auto;left:auto;bottom:0;right:1%;color:var(--ink)}
+.songs{border-top:5px solid;display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:36px 0 48px}
+.side{color:#ad0e07}
+h2{font-size:1.5rem;margin:.5em 0}
+p{margin:.6em 0}
+.policy{max-width:740px;padding:3em 0}
+.policy h2{margin-top:1.7em}
+.foot{padding:24px 0;flex-wrap:wrap}
+@media(max-width:760px){
+.hero,.songs{grid-template-columns:1fr;gap:28px}
+.hero h1{font-size:21vw}
+.art{width:min(92%,400px);margin:auto}
+.brand{font-size:1.05rem;gap:7px}
+.brand img{width:36px}
+nav,.foot{font-size:.82rem}
+}

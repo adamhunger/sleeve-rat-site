@@ -1,18 +1,31 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sleeve Rat · Personal CD ripper for macOS</title>
-<style>
-body{margin:auto;padding:5vw;max-width:740px;background:#fff4d9;color:#201923;font:18px/1.55 system-ui}
-nav,footer{display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;border-bottom:3px solid;padding:1rem 0;font-weight:750}
-a{color:#852a16;text-underline-offset:4px}
-h1{font:italic 900 clamp(3rem,10vw,6.8rem)/.95 Georgia;letter-spacing:-.055em;margin:.65em 0 .35em}
-h2{font-size:1.35rem;line-height:1.2;margin:1.6em 0 .3em}
-p{margin:.6em 0 1em}
-.lead{font:1.6rem/1.35 Georgia}
-footer{margin-top:3em;border-top:3px solid;border-bottom:0;font-size:.9rem}
-.disc{display:inline-block;width:1em;height:1em;background:radial-gradient(circle,#fff4d9 10%,#201923 11% 15%,#ff602d 16% 36%,#201923 37%);border-radius:50%;vertical-align:middle;margin-right:.45em}
-</style></head><body><nav><a href="./"><span class="disc"></span>Sleeve Rat</a><a href="privacy.html">Privacy policy</a></nav><main><h1>Sleeve Rat</h1>
-<p class="lead">A personal CD ripper for Mac collectors who want the songs, the sleeve and the liner notes together.</p>
-<h2>From disc to album folder</h2>
-<p>Sleeve Rat reads an audio CD on your Mac, identifies tracks using MusicBrainz and AcoustID, and encodes numbered MP3s. Photograph the sleeve to keep the artwork with the track list.</p>
-<h2>How Google Drive fits in</h2>
-<p>With your permission, Sleeve Rat checks your Music folder for previous rips, resumes unfinished albums and uploads each track with its metadata. It checks the uploaded size and checksum before removing the temporary MP3.</p>
-<p>Sleeve Rat is a private, personal-use command-line application. This site provides information about the app and its <a href="privacy.html">use of Google Drive data</a>.</p></main><footer>Adam Hunger · Sleeve Rat<a href="https://github.com/adamhunger/sleeve-rat-site/issues">Contact the developer</a></footer></body></html>
+<link rel="icon" href="sleeve-rat.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav class="wrap">
+<a class="brand" href="./"><img alt="" src="sleeve-rat.png"> Sleeve Rat</a>
+<a href="privacy.html">Privacy policy</a>
+</nav></header>
+<main class="wrap">
+<section class="hero">
+  <div>
+    <div class="label">Personal CD ripper / macOS</div>
+    <h1>Sleeve<br><span>Rat</span></h1>
+    <p>Keep the songs, the sleeve and the liner notes together. One folder for every CD in your collection.</p>
+  </div>
+  <div class="art"><img src="sleeve-rat.png" width="1254" height="1254" alt="A grinning rat in a leather jacket and razor-thin shades holding a CD"></div>
+</section>
+<section class="songs" aria-label="How Sleeve Rat works">
+  <div><span class="side">01 / The disc</span><h2>Rip the tracks</h2>
+  <p>Sleeve Rat reads a CD on your Mac, looks up tracks with MusicBrainz and AcoustID, and saves numbered MP3s.</p></div>
+  <div><span class="side">02 / The sleeve</span><h2>Keep the artwork</h2>
+  <p>Photograph the sleeve and save it alongside the track list. For live recordings, compare transcripts with concert setlists to identify songs.</p></div>
+  <div><span class="side">03 / The archive</span><h2>Back up to Drive</h2>
+  <p>With your permission, Sleeve Rat checks your Google Drive Music folder for previous rips and resumes unfinished albums. It verifies each upload’s size and checksum before deleting the temporary MP3.</p>
+  <a href="privacy.html">How Sleeve Rat uses Drive data</a></div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>Adam Hunger · Sleeve Rat · Private command-line app</span>
+<a href="https://github.com/adamhunger/sleeve-rat-site/issues">Contact the developer</a></div></footer>
+</body></html>
