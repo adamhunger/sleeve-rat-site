@@ -42,3 +42,9 @@ nav,.foot{font-size:.82rem}
 .live p:first-child{margin-top:0}
 .live a{font-weight:700}
 @media(max-width:760px){.live{grid-template-columns:1fr;gap:1em}}
+.story{padding:clamp(24px,5vw,64px);margin:0 0 48px;background:var(--ink);color:var(--paper);box-shadow:7px 7px var(--red)}
+.story .label{background:var(--ice);color:var(--ink)}
+.story h2{font-size:clamp(2rem,6vw,5rem);line-height:.96;font-style:italic}
+.story p{max-width:66ch;margin:1em 0 0}
+.story a{color:var(--ice)}
+.story a:hover{color:white}
